@@ -1,26 +1,26 @@
 {
-    "version": "0.0.11",
+    "version": "0.0.12",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/carapace-sh/carapace-man/releases/download/v0.0.11/carapace-man_0.0.11_windows_386.zip",
+            "url": "https://github.com/carapace-sh/carapace-man/releases/download/v0.0.12/carapace-man_0.0.12_windows_386.zip",
             "bin": [
                 "carapace-man.exe"
             ],
-            "hash": "aebb12a5917d3cb1de9a30648110f34751c2a10dd650f14986cb0b89c9a3f617"
+            "hash": "7c253d1a87cba6e0b1d2fd0ccc05bcdad98cc3ef874ea2484c18c5963cb27a7f"
         },
         "64bit": {
-            "url": "https://github.com/carapace-sh/carapace-man/releases/download/v0.0.11/carapace-man_0.0.11_windows_amd64.zip",
+            "url": "https://github.com/carapace-sh/carapace-man/releases/download/v0.0.12/carapace-man_0.0.12_windows_amd64.zip",
             "bin": [
                 "carapace-man.exe"
             ],
-            "hash": "f7b9010e920ae8478eecefb71d6d79bce53f8831ba082ee566582325e3adbd1f"
+            "hash": "682e98bc4ec5670f5115d72e30110903eefbfc915286aae526724023c9212ad0"
         },
         "arm64": {
-            "url": "https://github.com/carapace-sh/carapace-man/releases/download/v0.0.11/carapace-man_0.0.11_windows_arm64.zip",
+            "url": "https://github.com/carapace-sh/carapace-man/releases/download/v0.0.12/carapace-man_0.0.12_windows_arm64.zip",
             "bin": [
                 "carapace-man.exe"
             ],
-            "hash": "f490ec6ee778ed504aeb4bfcb516a00eb1b5d5514112dfee818de0a2ca181ddb"
+            "hash": "b23bc882095fc2a6407df652f60d87b71eee5c7931831b1a14d12a5fb86ba567"
         }
     },
     "homepage": "https://github.com/carapace-sh/carapace-man",
